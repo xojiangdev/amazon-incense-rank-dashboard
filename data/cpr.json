@@ -1,248 +1,248 @@
 {
   "meta": {
-    "generated_at": "2026-12-31T23:14:31+00:00",
+    "generated_at": "2027-01-01T23:18:02+00:00",
     "calib": 1.0,
     "source": "sellersprite spr (primary) + sorftime positions 21-30 avg /30*8 (fallback)"
   },
   "data": [
     {
       "keyword": "lavender incense sticks",
-      "cpr": 121,
-      "avg_monthly_sales": 453,
+      "cpr": 87,
+      "avg_monthly_sales": 323,
       "samples": 10
     },
     {
       "keyword": "lavender incense",
-      "cpr": 1406,
-      "avg_monthly_sales": 5270,
+      "cpr": 1495,
+      "avg_monthly_sales": 5603,
       "samples": 10
     },
     {
       "keyword": "hinoki incense",
-      "cpr": 676,
-      "avg_monthly_sales": 2533,
+      "cpr": 646,
+      "avg_monthly_sales": 2419,
       "samples": 10
     },
     {
       "keyword": "japanese incense",
-      "cpr": 534,
-      "avg_monthly_sales": 2002,
-      "samples": 10
-    },
-    {
-      "keyword": "incense holder with ash catcher",
-      "cpr": 131,
-      "avg_monthly_sales": 490,
+      "cpr": 540,
+      "avg_monthly_sales": 2022,
       "samples": 10
     },
     {
       "keyword": "incense holder",
-      "cpr": 322,
-      "avg_monthly_sales": 1205,
+      "cpr": 192,
+      "avg_monthly_sales": 719,
       "samples": 10
     },
     {
       "keyword": "incense holder for sticks",
-      "cpr": 1639,
-      "avg_monthly_sales": 6145,
+      "cpr": 597,
+      "avg_monthly_sales": 2238,
+      "samples": 10
+    },
+    {
+      "keyword": "incense holder with ash catcher",
+      "cpr": 115,
+      "avg_monthly_sales": 428,
       "samples": 10
     },
     {
       "keyword": "agarwood incense",
       "cpr": 378,
-      "avg_monthly_sales": 1414,
-      "samples": 10
-    },
-    {
-      "keyword": "natural incense",
-      "cpr": 1219,
-      "avg_monthly_sales": 4571,
-      "samples": 10
-    },
-    {
-      "keyword": "natural incense sticks",
-      "cpr": 639,
-      "avg_monthly_sales": 2395,
+      "avg_monthly_sales": 1415,
       "samples": 10
     },
     {
       "keyword": "incense sticks",
-      "cpr": 343,
-      "avg_monthly_sales": 1284,
+      "cpr": 578,
+      "avg_monthly_sales": 2167,
+      "samples": 10
+    },
+    {
+      "keyword": "natural incense sticks",
+      "cpr": 675,
+      "avg_monthly_sales": 2530,
+      "samples": 10
+    },
+    {
+      "keyword": "natural incense",
+      "cpr": 740,
+      "avg_monthly_sales": 2773,
       "samples": 10
     },
     {
       "keyword": "chinese incense",
-      "cpr": 593,
-      "avg_monthly_sales": 2221,
+      "cpr": 406,
+      "avg_monthly_sales": 1522,
       "samples": 10
     },
     {
-      "keyword": "incense cones holder",
-      "cpr": 149,
-      "avg_monthly_sales": 557,
+      "keyword": "incense burner",
+      "cpr": 417,
+      "avg_monthly_sales": 1562,
+      "samples": 10
+    },
+    {
+      "keyword": "brass incense holder",
+      "cpr": 409,
+      "avg_monthly_sales": 1532,
       "samples": 10
     },
     {
       "keyword": "incense holders",
-      "cpr": 305,
-      "avg_monthly_sales": 1143,
+      "cpr": 314,
+      "avg_monthly_sales": 1176,
+      "samples": 10
+    },
+    {
+      "keyword": "incense cone burner",
+      "cpr": 380,
+      "avg_monthly_sales": 1423,
+      "samples": 10
+    },
+    {
+      "keyword": "incense stick holder",
+      "cpr": 1894,
+      "avg_monthly_sales": 7102,
       "samples": 10
     },
     {
       "keyword": "lotus incense holder",
       "cpr": 49,
-      "avg_monthly_sales": 183,
+      "avg_monthly_sales": 182,
       "samples": 10
     },
     {
-      "keyword": "incense burner",
-      "cpr": 420,
-      "avg_monthly_sales": 1574,
+      "keyword": "incense cones holder",
+      "cpr": 148,
+      "avg_monthly_sales": 554,
       "samples": 10
     },
     {
       "keyword": "cone incense burner",
-      "cpr": 204,
-      "avg_monthly_sales": 762,
-      "samples": 10
-    },
-    {
-      "keyword": "brass incense holder",
-      "cpr": 412,
-      "avg_monthly_sales": 1541,
-      "samples": 10
-    },
-    {
-      "keyword": "incense stick holder",
-      "cpr": 2000,
-      "avg_monthly_sales": 7499,
-      "samples": 10
-    },
-    {
-      "keyword": "incense cone burner",
-      "cpr": 379,
-      "avg_monthly_sales": 1419,
+      "cpr": 214,
+      "avg_monthly_sales": 802,
       "samples": 10
     },
     {
       "keyword": "japanese incense holder",
-      "cpr": 787,
-      "avg_monthly_sales": 2951,
+      "cpr": 761,
+      "avg_monthly_sales": 2853,
       "samples": 10
     },
     {
       "keyword": "incense stick burner",
-      "cpr": 836,
-      "avg_monthly_sales": 3132,
+      "cpr": 825,
+      "avg_monthly_sales": 3093,
       "samples": 10
     },
     {
       "keyword": "incense holder box",
       "cpr": 185,
-      "avg_monthly_sales": 691,
+      "avg_monthly_sales": 693,
       "samples": 10
     },
     {
       "keyword": "incense holder black",
       "cpr": 132,
-      "avg_monthly_sales": 495,
+      "avg_monthly_sales": 492,
       "samples": 10
     },
     {
       "keyword": "glass incense holder",
-      "cpr": 216,
-      "avg_monthly_sales": 809,
+      "cpr": 208,
+      "avg_monthly_sales": 779,
       "samples": 10
     },
     {
       "keyword": "wooden incense holder",
-      "cpr": 104,
+      "cpr": 105,
       "avg_monthly_sales": 390,
       "samples": 10
     },
     {
       "keyword": "agarbatti stand",
-      "cpr": 248,
-      "avg_monthly_sales": 929,
+      "cpr": 593,
+      "avg_monthly_sales": 2222,
       "samples": 10
     },
     {
       "keyword": "incense",
-      "cpr": 1170,
-      "avg_monthly_sales": 4386,
+      "cpr": 1058,
+      "avg_monthly_sales": 3965,
       "samples": 10
     },
     {
       "keyword": "palo santo sticks",
-      "cpr": 580,
-      "avg_monthly_sales": 2174,
-      "samples": 10
-    },
-    {
-      "keyword": "palo santo incense",
-      "cpr": 424,
-      "avg_monthly_sales": 1587,
-      "samples": 10
-    },
-    {
-      "keyword": "palo santo",
-      "cpr": 1868,
-      "avg_monthly_sales": 7002,
+      "cpr": 616,
+      "avg_monthly_sales": 2307,
       "samples": 10
     },
     {
       "keyword": "palo santo incense sticks",
-      "cpr": 732,
-      "avg_monthly_sales": 2744,
+      "cpr": 701,
+      "avg_monthly_sales": 2625,
+      "samples": 10
+    },
+    {
+      "keyword": "palo santo incense",
+      "cpr": 426,
+      "avg_monthly_sales": 1595,
+      "samples": 10
+    },
+    {
+      "keyword": "palo santo",
+      "cpr": 1907,
+      "avg_monthly_sales": 7150,
       "samples": 10
     },
     {
       "keyword": "pine incense sticks",
-      "cpr": 1168,
-      "avg_monthly_sales": 4378,
-      "samples": 10
-    },
-    {
-      "keyword": "sandalwood incense",
-      "cpr": 148,
-      "avg_monthly_sales": 553,
+      "cpr": 1166,
+      "avg_monthly_sales": 4372,
       "samples": 10
     },
     {
       "keyword": "sandalwood incense sticks",
-      "cpr": 938,
-      "avg_monthly_sales": 3517,
+      "cpr": 935,
+      "avg_monthly_sales": 3504,
       "samples": 10
     },
     {
-      "keyword": "sage spray for cleansing negative energy and protection",
-      "cpr": 159,
-      "avg_monthly_sales": 594,
-      "samples": 10
-    },
-    {
-      "keyword": "sage stick",
-      "cpr": 476,
-      "avg_monthly_sales": 1785,
+      "keyword": "sandalwood incense",
+      "cpr": 145,
+      "avg_monthly_sales": 541,
       "samples": 10
     },
     {
       "keyword": "sage sticks for cleansing negative energy",
-      "cpr": 536,
-      "avg_monthly_sales": 2008,
+      "cpr": 544,
+      "avg_monthly_sales": 2038,
+      "samples": 10
+    },
+    {
+      "keyword": "sage spray for cleansing negative energy and protection",
+      "cpr": 106,
+      "avg_monthly_sales": 395,
+      "samples": 10
+    },
+    {
+      "keyword": "sage stick",
+      "cpr": 474,
+      "avg_monthly_sales": 1774,
       "samples": 10
     },
     {
       "keyword": "white sage incense sticks",
       "cpr": 516,
-      "avg_monthly_sales": 1934,
+      "avg_monthly_sales": 1935,
       "samples": 10
     },
     {
       "keyword": "white sage incense",
-      "cpr": 887,
-      "avg_monthly_sales": 3325,
+      "cpr": 947,
+      "avg_monthly_sales": 3551,
       "samples": 10
     },
     {
@@ -253,20 +253,14 @@
     },
     {
       "keyword": "incense stick",
-      "cpr": 34,
-      "avg_monthly_sales": 126,
+      "cpr": 41,
+      "avg_monthly_sales": 151,
       "samples": 10
     },
     {
       "keyword": "oil diffuser humidifier",
-      "cpr": 6552,
-      "avg_monthly_sales": 24569,
-      "samples": 10
-    },
-    {
-      "keyword": "essential oil",
-      "cpr": 6922,
-      "avg_monthly_sales": 25956,
+      "cpr": 6523,
+      "avg_monthly_sales": 24461,
       "samples": 10
     },
     {
@@ -276,45 +270,51 @@
       "samples": 10
     },
     {
-      "keyword": "eye mask sleeping",
-      "cpr": 1717,
-      "avg_monthly_sales": 6437,
-      "samples": 10
-    },
-    {
-      "keyword": "sleep mask",
-      "cpr": 3501,
-      "avg_monthly_sales": 13128,
+      "keyword": "essential oil",
+      "cpr": 7032,
+      "avg_monthly_sales": 26369,
       "samples": 10
     },
     {
       "keyword": "weighted eye",
-      "cpr": 1467,
-      "avg_monthly_sales": 5501,
+      "cpr": 93,
+      "avg_monthly_sales": 346,
+      "samples": 10
+    },
+    {
+      "keyword": "eye mask sleeping",
+      "cpr": 2444,
+      "avg_monthly_sales": 9162,
       "samples": 10
     },
     {
       "keyword": "weighted eye mask",
-      "cpr": 658,
-      "avg_monthly_sales": 2465,
+      "cpr": 671,
+      "avg_monthly_sales": 2513,
       "samples": 10
     },
     {
-      "keyword": "incent holder",
-      "cpr": 225,
-      "avg_monthly_sales": 844,
+      "keyword": "sleep mask",
+      "cpr": 3378,
+      "avg_monthly_sales": 12667,
       "samples": 10
     },
     {
       "keyword": "upside down incense holder",
       "cpr": 471,
-      "avg_monthly_sales": 1763,
+      "avg_monthly_sales": 1764,
       "samples": 10
     },
     {
       "keyword": "incense holder cute",
-      "cpr": 87,
-      "avg_monthly_sales": 324,
+      "cpr": 85,
+      "avg_monthly_sales": 318,
+      "samples": 10
+    },
+    {
+      "keyword": "incent holder",
+      "cpr": 213,
+      "avg_monthly_sales": 797,
       "samples": 10
     },
     {
